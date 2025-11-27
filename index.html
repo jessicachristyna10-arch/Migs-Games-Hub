@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Migs Jogos
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <div class="brand"><div class="logo">MH</div><div>Migs Jogos</div></div>
+        <div class="muted">Pesquise e filtre para encontrar seu jogo</div>
+      </div>
+
+      <div class="controls">
+        <div class="input"><span>🔎</span><input id="q" type="search" placeholder="Buscar jogos"></div>
+        <select id="cat" class="select">
+          <option value="">Todas as categorias</option>
+          <option>Ação</option>
+          <option>Arcade</option>
+          <option>Corrida</option>
+          <option>Estratégia</option>
+          <option>Puzzle</option>
+          <option>Clássico</option>
+        </select>
+        <button id="limpar" class="button">Limpar filtros</button>
+      </div>
+
+      <div id="grid" class="grid">
+
+        <article class="card" data-categoria="Estratégia" data-titulo="Jogo da Velha">
+          <div class="thumb">❌⭕</div>
+          <div class="content">
+            <div class="title">Jogo da Velha</div>
+            <div class="meta"><span class="tag">Estratégia</span><a class="play" href="#" data-game="velha">Jogar</a></div>
+          </div>
+        </article>
+
+        <article class="card" data-categoria="Ação" data-titulo="Snake">
+          <div class="thumb">🐍</div>
+          <div class="content">
+            <div class="title">Snake</div>
+            <div class="meta"><span class="tag">Ação</span><a class="play" href="#" data-game="snake">Jogar</a></div>
+          </div>
+        </article>
+
+        <article class="card" data-categoria="Arcade" data-titulo="Pong">
+          <div class="thumb">🏓</div>
+          <div class="content">
+            <div class="title">Pong</div>
+            <div class="meta"><span class="tag">Arcade</span><a class="play" href="#" data-game="pong">Jogar</a></div>
+          </div>
+        </article>
+
+        <article class="card" data-categoria="Puzzle" data-titulo="Memória">
+          <div class="thumb">🧠</div>
+          <div class="content">
+            <div class="title">Memória</div>
+            <div class="meta"><span class="tag">Puzzle</span><a class="play" href="#" data-game="memory">Jogar</a></div>
+          </div>
+        </article>
+
+        <article class="card" data-categoria="Arcade" data-titulo="Breakout">
+          <div class="thumb">🧱</div>
+          <div class="content">
+            <div class="title">Breakout</div>
+            <div class="meta"><span class="tag">Arcade</span><a class="play" href="#" data-game="breakout">Jogar</a></div>
+          </div>
+        </article>
+        <article class="card" data-categoria="Estratégia" data-titulo="Paciência">
+          <div class="thumb">🂡</div>
+          <div class="content">
+            <div class="title">Paciência</div>
+            <div class="meta"><span class="tag">Estratégia</span><a class="play" href="#" data-game="paciencia">Jogar</a></div>
+          </div>
+        </article>
+        <article class="card" data-categoria="Arcade" data-titulo="Subway Surfers">
+          <div class="thumb">🏃‍♂️</div>
+          <div class="content">
+            <div class="title">Subway Surfers</div>
+            <div class="meta"><span class="tag">Arcade</span><a class="play" href="#" data-game="subway">Jogar</a></div>
+          </div>
+        </article>
+        <article class="card" data-categoria="Simulação" data-titulo="Fazenda">
+          <div class="thumb">🌾</div>
+          <div class="content">
+            <div class="title">Simulador de Fazenda</div>
+            <div class="meta"><span class="tag">Simulação</span><a class="play" href="#" data-game="fazenda">Jogar</a></div>
+          </div>
+        </article>
+
+        <article class="card" data-categoria="Corrida" data-titulo="Jogo de Carro">
+          <div class="thumb">🚗</div>
+          <div class="content">
+            <div class="title">Jogo de Carro</div>
+            <div class="meta"><span class="tag">Corrida</span><a class="play" href="#" data-game="carro">Jogar</a></div>
+          </div>
+        </article>
+
+        <article class="card" data-categoria="Esporte" data-titulo="Futebol">
+          <div class="thumb">⚽</div>
+          <div class="content">
+            <div class="title">Futebol</div>
+            <div class="meta"><span class="tag">Esporte</span><a class="play" href="#" data-game="futebol">Jogar</a></div>
+          </div>
+        </article>
+
+        <article class="card" data-categoria="Puzzle" data-titulo="2048">
+          <div class="thumb">🔢</div>
+          <div class="content">
+            <div class="title">2048</div>
+            <div class="meta"><span class="tag">Puzzle</span><a class="play" href="#" data-game="g2048">Jogar</a></div>
+          </div>
+        </article>
+
+        <article class="card" data-categoria="Puzzle" data-titulo="Brain Test">
+          <div class="thumb">🧠</div>
+          <div class="content">
+            <div class="title">Brain Test</div>
+            <div class="meta"><span class="tag">Puzzle</span><a class="play" href="#" data-game="braintest">Jogar</a></div>
+          </div>
+        </article>
+      </div>
+
+      <div id="vazio" class="empty">Nenhum jogo encontrado</div>
+      <div id="overlay" class="overlay hidden">
+        <div class="overlay-inner">
+          <div class="overlay-bar">
+            <div id="status" class="status">Pronto</div>
+            <div class="overlay-actions">
+              <button id="reiniciar" class="button small">Reiniciar</button>
+              <button id="fechar" class="button small">Fechar</button>
+            </div>
+          </div>
+          <div id="game-container" class="game-container"></div>
+        </div>
+      </div>
+    </div>
+
+    
+  </body>
+  </html>
+
